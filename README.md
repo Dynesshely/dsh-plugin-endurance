@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Development has moved to the [Deepseek-Harness-Plus](https://github.com/Dynesshely/Deepseek-Harness-Plus) monorepo: [`packages/dsh-plugin-endurance`](https://github.com/Dynesshely/Deepseek-Harness-Plus/tree/main/packages/dsh-plugin-endurance).
+
 <div align="center">
 
 <img src="assets/banner.svg" alt="Endurance — run the full duration, verify until it converges" width="100%" />
